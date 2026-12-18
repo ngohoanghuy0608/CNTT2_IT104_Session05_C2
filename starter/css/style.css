@@ -1,6 +1,6 @@
-/* Bài C2: viết các quy tắc ở đây (xem đề). */
+
 body {
-  background-color: #fdfaf3;;
+  background-color: #fdfaf3;
   font-family: Arial, sans-serif;
   font-size: 16px;
   line-height: 1.6;
@@ -18,8 +18,8 @@ strong{
 }
 
 blockquote{
-    font-style: italic;
-    background-color: rgba(14, 90, 109, 0.1);
+  font-style: italic;
+  background-color: rgba(14, 90, 109, 0.1);
 }
 
 footer{
